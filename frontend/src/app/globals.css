@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  button,
+  [data-no-print="true"] {
+    display: none !important;
+  }
+
+  .overflow-y-auto,
+  .overflow-auto,
+  .overflow-x-auto,
+  .overflow-hidden,
+  [style*="overflow"] {
+    overflow: visible !important;
+    max-height: none !important;
+    height: auto !important;
+  }
+}
